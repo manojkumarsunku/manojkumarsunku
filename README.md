@@ -1,56 +1,106 @@
-# Hi 👋, I'm Manoj Kumar
+<div align="center">
 
-### Aspiring Software Engineer | Python & C++ Developer
+# 👋 Hi, I'm Manoj Kumar!
 
-🚀 Passionate about programming, software development and building real-world projects.
+### 💻 Aspiring Software Engineer | Python | C++
+
+🚀 Welcome to my GitHub profile!
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=500&lines=Software+Engineering+Enthusiast;Python+%26+C%2B%2B+Learner;Always+Learning+New+Things!" />
+
+</div>
+
+---
 
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science Student
-- 💻 Interested in Software Engineering
+- 💻 Interested in Software Development
 - 🐍 Learning Python and C++
-- 🌐 Exploring Web Development
-- 📚 Always interested in learning new technologies.
+- 🌐 Interested in Web Development
+- 🚀 Passionate about building projects
+- 🌱 Always learning new technologies
+- ⭐ Goal: Become a Professional Software Engineer
 
-## 🛠️ Technical Skills
+## 🛠️ My Technical Skills
 
-**Programming Languages**
-- Python
-- C++
+### 💻 Programming Languages
 
-**Web Technologies**
-- HTML
-- CSS
-- JavaScript
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp" />
+</p>
 
-**Tools**
-- Git
-- GitHub
-- VS Code
+### 🌐 Web Technologies
 
-## 🚀 Projects
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-- Employee Management System
-- Inventory Management System
-- Movie Ticket Booking System
-- Mobile Recharge System
+### 🔧 Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=github,git,vscode" />
+</p>
+
+---
+
+## 🚀 My Projects
+
+- 📌 Python Programming Projects
+- 📌 C++ Programming Projects
+- 📌 Web Development Projects
+- 📌 Software Development Projects
+
+---
 
 ## 🌱 Currently Learning
 
-- Python Programming
-- C++ Programming
+- Python
+- C++
 - Data Structures
 - Web Development
+- Software Engineering
+
+---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=manojkumarsunku&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manojkumarsunku&layout=compact&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=manojkumarsunku&show_icons=true&theme=tokyonight" width="400" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=manojkumarsunku&theme=tokyonight" width="400" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manojkumarsunku&layout=compact&theme=tokyonight" width="350" />
+
+</div>
+
+---
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/manojkumarsunku
+<div align="center">
+
+<a href="https://www.linkedin.com/in/manoj-kumar-9b58bb453" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=manojsunku18@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/manojkumarsunku" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 ---
-⭐ Thanks for visiting my profile!
+
+<div align="center">
+
+# ⭐ THANK YOU FOR VISITING MY PROFILE! ⭐
+
+### 💙 Keep Learning | Keep Growing | Keep Coding 🚀
+
+</div>

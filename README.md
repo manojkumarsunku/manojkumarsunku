@@ -33,30 +33,33 @@
 ### 🌐 Web Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<img src="https://skillicons.dev/icons?i=html,css" />
 </p>
 
 ### 🔧 Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=github,git,vscode" />
+<img src="https://skillicons.dev/icons?i=MS Word, MS Excel, Google Docs, Google Sheets" />
 </p>
 
+### Python Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?= Pandas, Numpy, Matplotlib, Seaborn" />
+</p>
 ---
 
 ## 🚀 My Projects
 
-- 📌 Python Programming Projects
-- 📌 C++ Programming Projects
-- 📌 Web Development Projects
-- 📌 Software Development Projects
+- 📌 Python Sales Dashboard
+- 📌 Student Performance Analysis
+- 📌 Invoice Generator With PDF
 
 ---
 
 ## 🌱 Currently Learning
 
 - Python
-- C++
 - Data Structures
 - Web Development
 - Software Engineering
